@@ -1,9 +1,4 @@
-
-/* ================================
-   HACHIEMEL - LOGIN
-   Minimalist Black & White
-================================ */
-
+/* 1. RESET & GLOBAL */
 * {
     margin: 0;
     padding: 0;
@@ -11,69 +6,75 @@
 }
 
 body {
-    font-family: 'Segoe UI', Arial, sans-serif;
-    background: #f2f2f2;
-    min-height: 100vh;
     display: flex;
     align-items: center;
     justify-content: center;
+    min-height: 100vh;
     padding: 20px;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f2f2f2;
 }
 
+/* 2. LOGIN FORM */
 form {
-    background: #fff;
     width: 100%;
     max-width: 390px;
     padding: 40px;
     border-radius: 12px;
-    box-shadow: 0 8px 35px rgba(0,0,0,0.07);
+    background: #fff;
+    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
 }
 
+/* 3. FORM TITLE */
 form h2 {
+    margin-bottom: 30px;
     color: #171717;
     font-size: 25px;
-    margin-bottom: 30px;
-    text-align: center;
     letter-spacing: 1px;
+    text-align: center;
 }
 
+/* 4. FORM LABELS */
 form label {
     display: block;
+    margin-bottom: 7px;
     color: #444;
     font-size: 13px;
     font-weight: 600;
-    margin-bottom: 7px;
 }
 
+/* 5. INPUT FIELDS */
 form input[type="text"],
 form input[type="password"] {
     width: 100%;
     padding: 13px;
     border: 1px solid #ddd;
     border-radius: 6px;
-    font-size: 14px;
     outline: none;
-    transition: 0.2s;
+    font-size: 14px;
+    transition: border-color 0.2s;
 }
 
 form input:focus {
     border-color: #171717;
 }
 
+/* 6. SUBMIT BUTTON */
 form input[type="submit"] {
     width: 100%;
-    background: #171717;
-    color: white;
+    margin-top: 10px;
     padding: 13px;
     border: none;
     border-radius: 6px;
+    color: #fff;
+    background: #171717;
     font-size: 14px;
     font-weight: 600;
     cursor: pointer;
-    transition: 0.2s;
-    margin-top: 10px;
+    transition: background 0.2s;
 }
 
 form input[type="submit"]:hover {
     background: #444;
 }
+
