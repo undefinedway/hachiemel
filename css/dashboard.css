@@ -1,3 +1,4 @@
+
 /* RESET */
 * {
     margin: 0;
@@ -18,17 +19,22 @@ body > table {
     min-height: 100vh;
     border: none;
     border-collapse: collapse;
-    table-layout: auto;
+    table-layout: fixed;
+}
+
+body > table > tbody > tr:first-child {
+    height: 90px;
 }
 
 /* HEADER */
 .header {
-    height: 100px;
-    padding: 24px 30px;
+    height: 90px;
+    padding: 20px 30px;
     background: #111;
     color: #fff;
     text-align: left;
 }
+
 .header h2 {
     font-size: 23px;
     font-weight: 600;
@@ -37,8 +43,8 @@ body > table {
 
 /* SIDEBAR */
 .sidebar {
-    width: 20%;
-    min-width: 200px;
+    width: 230px !important;
+    min-width: 230px;
     padding: 30px 20px;
     background: #171717;
     color: #fff;
@@ -54,24 +60,29 @@ body > table {
 }
 
 .sidebar ul {
+    width: 100%;
     list-style: none;
 }
 
 .sidebar li {
-    margin-bottom: 8px;
-}
-.sidebar a {
-    display: block;
     width: 100%;
-    padding: 12px 15px;
-    border-radius: 7px;
+    margin-bottom: 10px;
+}
 
+/* SEMUA MENU UKURANNYA SAMA */
+.sidebar a {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 46px;
+    padding: 12px 15px;
+
+    border-radius: 6px;
     color: #ccc;
     font-size: 14px;
     text-decoration: none;
 
-    transition: background 0.2s ease,
-                color 0.2s ease;
+    transition: 0.2s ease;
 }
 
 .sidebar a:hover {
@@ -85,12 +96,14 @@ body > table {
 
 /* CONTENT */
 .content {
-    width: 80%;
+    width: auto;
     min-height: 600px;
     padding: 40px;
     background: #f5f5f5;
     vertical-align: top;
+    overflow-x: auto;
 }
+
 .content h3 {
     margin: 20px 0;
     color: #171717;
@@ -104,7 +117,7 @@ body > table {
     font-size: 14px;
 }
 
-/* CONTENT BUTTON */
+/* BUTTON INPUT DATA */
 .content > a {
     display: inline-block;
     margin-bottom: 15px;
@@ -116,8 +129,7 @@ body > table {
 
     font-size: 13px;
     text-decoration: none;
-
-    transition: background 0.2s ease;
+    transition: 0.2s ease;
 }
 
 .content > a:hover {
@@ -147,72 +159,23 @@ body > table {
     font-weight: 600;
 }
 
-.content table tr:last-child td {
-    border-bottom: none;
-}
 .content table tr:not(:first-child):hover {
     background: #f8f8f8;
 }
 
-/* TABLE LINKS */
+/* TABLE ACTION */
 .content table a {
     display: inline-block;
-    padding: 5px 8px;
+    padding: 6px 10px;
     border-radius: 4px;
     color: #222;
     font-weight: 600;
     text-decoration: none;
-    transition: background 0.2s ease;
+    transition: 0.2s ease;
 }
 
 .content table a:hover {
     background: #eee;
-}
-
-/* FORM ELEMENTS */
-input,
-select,
-textarea {
-    font-family: inherit;
-    font-size: 14px;
-}
-input[type="text"],
-input[type="number"],
-input[type="password"],
-input[type="date"],
-textarea,
-select {
-    width: 100%;
-    padding: 12px 14px;
-    margin: 7px 0 16px;
-
-    border: 1px solid #ddd;
-    border-radius: 6px;
-
-    background: #fff;
-    outline: none;
-}
-
-input:focus,
-textarea:focus,
-select:focus {
-    border-color: #222;
-}
-
-/* SUBMIT BUTTON */
-input[type="submit"] {
-    padding: 12px 24px;
-    border: none;
-    border-radius: 6px;
-
-    background: #171717;
-    color: #fff;
-    cursor: pointer;
-    transition: background 0.2s ease;
-}
-
-input[type="submit"]:hover {
-    background: #444;
 }
 
 /* FOOTER */
@@ -226,17 +189,20 @@ input[type="submit"]:hover {
 
 /* RESPONSIVE */
 @media (max-width: 768px) {
+    body > table {
+        table-layout: auto;
+    }
+
     .sidebar {
-        width: 200px;
-        min-width: 150px;
-        padding: 20px 10px;
+        width: 180px !important;
+        min-width: 180px;
+        padding: 20px 12px;
     }
 
     .content {
-        width: 80%;
         padding: 20px;
-        overflow-x: auto;
     }
+
     .content table {
         min-width: 500px;
     }
@@ -244,38 +210,4 @@ input[type="submit"]:hover {
     .header {
         padding: 18px;
     }
-}
-
-/* RAPIIKAN KOLOM AKSI PADA TABEL BARANG */
-.content .data-barang tr:first-child td:last-child {
-    text-align: center;
-}
-
-.content .data-barang tr:not(:first-child) td:nth-last-child(-n+2) {
-    text-align: center;
-    white-space: nowrap;
-}
-
-.content .data-barang tr:not(:first-child) td:nth-last-child(2) a {
-    min-width: 64px;
-    padding: 7px 12px;
-    background: #eeeeee;
-    color: #222;
-    text-align: center;
-}
-
-.content .data-barang tr:not(:first-child) td:nth-last-child(2) a:hover {
-    background: #dedede;
-}
-
-.content .data-barang tr:not(:first-child) td:last-child a {
-    min-width: 64px;
-    padding: 7px 12px;
-    background: #fff3f3;
-    color: #a04444;
-    text-align: center;
-}
-
-.content .data-barang tr:not(:first-child) td:last-child a:hover {
-    background: #f9e1e1;
 }

@@ -1,27 +1,37 @@
-<html>
-<link rel="stylesheet" href="css/baranginput.css">
-<form action="baranginputaksi.php" method="post">
-    <table>
-        <tr>
-            <td>ID Barang</td>
-            <td><input type="text" name="id_barang"></td>
-        </tr>
-        <tr>
-            <td>Nama Barang</td>
-            <td><input type="text" name="nama_barang"></td>
-        </tr>
-        <tr>
-            <td>Harga</td>
-            <td><input type="text" name="harga"></td>
-        </tr>
-        <tr>
-            <td>Stok Barang</td>
-            <td><input type="text" name="stok"></td>
-        </tr>
-        <tr>
-            <td></td>
-            <td><input type="submit" value="Simpan"></td>
-        </tr>
-    </table>
-</form>
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tambah Barang</title>
+    <link rel="stylesheet" href="css/form.css">
+</head>
+
+<body>
+
+    <main class="form-card">
+        <h1>Tambah Barang</h1>
+        <p>Isi data barang pada form berikut.</p>
+
+        <form action="baranginputaksi.php" method="post">
+
+            <label for="id_barang">ID Barang</label>
+            <input type="text" id="id_barang" name="id_barang" required>
+
+            <label for="nama_barang">Nama Barang</label>
+            <input type="text" id="nama_barang" name="nama_barang" required>
+
+            <label for="harga">Harga</label>
+            <input type="number" id="harga" name="harga" required>
+
+            <label for="stok">Stok Barang</label>
+            <input type="number" id="stok" name="stok" required>
+
+            <input type="submit" value="Simpan">
+
+        </form>
+    </main>
+
+</body>
 </html>
