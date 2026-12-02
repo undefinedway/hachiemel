@@ -29,7 +29,6 @@ body > table {
     color: #fff;
     text-align: left;
 }
-
 .header h2 {
     font-size: 23px;
     font-weight: 600;
@@ -61,7 +60,6 @@ body > table {
 .sidebar li {
     margin-bottom: 8px;
 }
-
 .sidebar a {
     display: block;
     width: 100%;
@@ -93,7 +91,6 @@ body > table {
     background: #f5f5f5;
     vertical-align: top;
 }
-
 .content h3 {
     margin: 20px 0;
     color: #171717;
@@ -153,7 +150,6 @@ body > table {
 .content table tr:last-child td {
     border-bottom: none;
 }
-
 .content table tr:not(:first-child):hover {
     background: #f8f8f8;
 }
@@ -180,7 +176,6 @@ textarea {
     font-family: inherit;
     font-size: 14px;
 }
-
 input[type="text"],
 input[type="number"],
 input[type="password"],
@@ -212,7 +207,6 @@ input[type="submit"] {
 
     background: #171717;
     color: #fff;
-
     cursor: pointer;
     transition: background 0.2s ease;
 }
@@ -243,7 +237,6 @@ input[type="submit"]:hover {
         padding: 20px;
         overflow-x: auto;
     }
-
     .content table {
         min-width: 500px;
     }
@@ -251,4 +244,38 @@ input[type="submit"]:hover {
     .header {
         padding: 18px;
     }
+}
+
+/* RAPIIKAN KOLOM AKSI PADA TABEL BARANG */
+.content .data-barang tr:first-child td:last-child {
+    text-align: center;
+}
+
+.content .data-barang tr:not(:first-child) td:nth-last-child(-n+2) {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.content .data-barang tr:not(:first-child) td:nth-last-child(2) a {
+    min-width: 64px;
+    padding: 7px 12px;
+    background: #eeeeee;
+    color: #222;
+    text-align: center;
+}
+
+.content .data-barang tr:not(:first-child) td:nth-last-child(2) a:hover {
+    background: #dedede;
+}
+
+.content .data-barang tr:not(:first-child) td:last-child a {
+    min-width: 64px;
+    padding: 7px 12px;
+    background: #fff3f3;
+    color: #a04444;
+    text-align: center;
+}
+
+.content .data-barang tr:not(:first-child) td:last-child a:hover {
+    background: #f9e1e1;
 }

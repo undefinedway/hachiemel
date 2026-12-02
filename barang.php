@@ -20,7 +20,6 @@
 
         <!-- ISI -->
         <tr>
-
             <!-- SIDEBAR -->
             <td width="20%" class="sidebar">
                 <h3>Menu</h3>
@@ -33,28 +32,25 @@
                     <li><a href="login.html">Logout</a></li>
                 </ul>
             </td>
-
             <!-- CONTENT -->
             <td class="content">
                 <a href="baranginput.php">Input Data Barang</a>
 
                 <h3>Daftar Barang</h3>
 
-                <table width="100%" border="1">
+                <table width="100%" border="1" class="data-barang">
                     <tr>
                         <td>Id Barang</td>
                         <td>Nama Barang</td>
                         <td>Harga</td>
                         <td>Stok</td>
-                        <td>Aksi</td>
+                        <td colspan="2">Aksi</td>
                     </tr>
-
                     <?php
                     include "koneksi.php";
                     $data = mysqli_query($koneksi, "SELECT * FROM barang");
                     while ($tampil = mysqli_fetch_array($data)) {
                     ?>
-
                     <tr>
                         <td><?php echo $tampil['id_barang']; ?></td>
                         <td><?php echo $tampil['nama_barang']; ?></td>
@@ -63,7 +59,6 @@
                         <td><a href="barangedit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a></td>
                         <td><a href="baranghapus.php?id=<?php echo $tampil['id_barang']; ?>">Hapus</a></td>
                     </tr>
-
                     <?php
                     }
                     ?>
