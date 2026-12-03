@@ -11,17 +11,17 @@
 <body>
     <table width="100%" border="0">
 
-        <!-- HEADER -->
         <tr>
-            <td colspan="2" align="center" class="header">
-                <h2>Dashboard</h2>
+            <td colspan="2" class="header">
+                <div class="header-content">
+                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button>
+                    <h2>Dashboard</h2>
+                </div>
             </td>
         </tr>
 
-        <!-- ISI -->
         <tr>
-            <!-- SIDEBAR -->
-            <td width="20%" class="sidebar">
+            <td class="sidebar">
                 <h3>Menu</h3>
 
                 <ul>
@@ -32,7 +32,7 @@
                     <li><a href="login.html">Logout</a></li>
                 </ul>
             </td>
-            <!-- CONTENT -->
+
             <td class="content">
                 <a href="baranginput.php">Input Data Barang</a>
 
@@ -40,42 +40,49 @@
 
                 <table width="100%" border="1" class="data-barang">
                     <tr>
-                        <td>Id Barang</td>
-                        <td>Nama Barang</td>
-                        <td>Harga</td>
-                        <td>Stok</td>
-                        <td colspan="2">Aksi</td>
+                        <th>Id Barang</th>
+                        <th>Nama Barang</th>
+                        <th>Harga</th>
+                        <th>Stok</th>
+                        <th colspan="2" class="aksi-header">Aksi</th>
                     </tr>
+
                     <?php
                     include "koneksi.php";
+
                     $data = mysqli_query($koneksi, "SELECT * FROM barang");
+
                     while ($tampil = mysqli_fetch_array($data)) {
                     ?>
+
                     <tr>
                         <td><?php echo $tampil['id_barang']; ?></td>
                         <td><?php echo $tampil['nama_barang']; ?></td>
                         <td>Rp <?php echo number_format($tampil['harga'], 0, ',', '.'); ?></td>
                         <td><?php echo $tampil['stok']; ?></td>
-                        <td><a href="barangedit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a></td>
-                        <td><a href="baranghapus.php?id=<?php echo $tampil['id_barang']; ?>">Hapus</a></td>
+                        <td class="aksi">
+                            <a href="barangedit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a>
+                        </td>
+                        <td class="aksi">
+                            <a href="baranghapus.php?id=<?php echo $tampil['id_barang']; ?>">Hapus</a>
+                        </td>
                     </tr>
+
                     <?php
                     }
                     ?>
 
                 </table>
-
             </td>
         </tr>
 
-        <!-- FOOTER -->
         <tr>
-            <td colspan="2" align="center" class="footer">
+            <td colspan="2" class="footer">
                 &copy; Asa
             </td>
         </tr>
 
     </table>
-
 </body>
+
 </html>

@@ -9,21 +9,19 @@
 </head>
 
 <body>
-
     <table width="100%" border="0">
 
-        <!-- HEADER -->
         <tr>
-            <td colspan="2" align="center" class="header">
-                <h2>Dashboard</h2>
+            <td colspan="2" class="header">
+                <div class="header-content">
+                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button>
+                    <h2>Dashboard</h2>
+                </div>
             </td>
         </tr>
 
-        <!-- ISI -->
         <tr>
-
-            <!-- SIDEBAR -->
-            <td width="20%" class="sidebar">
+            <td class="sidebar">
                 <h3>Menu</h3>
 
                 <ul>
@@ -35,19 +33,19 @@
                 </ul>
             </td>
 
-            <!-- CONTENT -->
             <td class="content">
                 <a href="transaksiinput.php">Input Data Transaksi</a>
+
                 <h3>Daftar Transaksi</h3>
 
                 <table width="100%" border="1">
                     <tr>
-                        <td>ID Transaksi</td>
-                        <td>ID Barang</td>
-                        <td>Harga</td>
-                        <td>Qty</td>
-                        <td>Harga Total</td>
-                        <td>NIP</td>
+                        <th>ID Transaksi</th>
+                        <th>ID Barang</th>
+                        <th>Harga</th>
+                        <th>Qty</th>
+                        <th>Harga Total</th>
+                        <th>NIP</th>
                     </tr>
 
                     <?php
@@ -72,18 +70,16 @@
                     ?>
 
                 </table>
-
             </td>
         </tr>
 
-        <!-- FOOTER -->
         <tr>
-            <td colspan="2" align="center" class="footer">
+            <td colspan="2" class="footer">
                 &copy; Asa
             </td>
         </tr>
 
     </table>
-
 </body>
+
 </html>

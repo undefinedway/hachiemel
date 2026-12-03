@@ -9,21 +9,19 @@
 </head>
 
 <body>
-
     <table width="100%" border="0">
 
-        <!-- HEADER -->
         <tr>
-            <td colspan="2" align="center" class="header">
-                <h2>Dashboard</h2>
+            <td colspan="2" class="header">
+                <div class="header-content">
+                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button>
+                    <h2>Dashboard</h2>
+                </div>
             </td>
         </tr>
 
-        <!-- ISI -->
         <tr>
-
-            <!-- SIDEBAR -->
-            <td width="20%" class="sidebar">
+            <td class="sidebar">
                 <h3>Menu</h3>
 
                 <ul>
@@ -35,7 +33,6 @@
                 </ul>
             </td>
 
-            <!-- CONTENT -->
             <td class="content">
                 <a href="pegawaiinput.php">Input Data Pegawai</a>
 
@@ -43,11 +40,12 @@
 
                 <table width="100%" border="1">
                     <tr>
-                        <td>NIP</td>
-                        <td>Nama</td>
-                        <td>Alamat</td>
-                        <td>Username</td>
-                        <td>Password</td>
+                        <th>NIP</th>
+                        <th>Nama</th>
+                        <th>Alamat</th>
+                        <th>Username</th>
+                        <th>Password</th>
+                        <th colspan="2" class="aksi-header">Aksi</th>
                     </tr>
 
                     <?php
@@ -64,8 +62,14 @@
                         <td><?php echo $tampil['alamat']; ?></td>
                         <td><?php echo $tampil['username']; ?></td>
                         <td><?php echo $tampil['password']; ?></td>
-                        <td><a href="pegawaiedit.php?id=<?php echo $tampil['nip']; ?>">Edit</a></td>
-                        <td><a href="pegawaihapus.php?id=<?php echo $tampil['nip']; ?>">Hapus</a></td>
+
+                        <td class="aksi">
+                            <a href="pegawaiedit.php?nip=<?php echo $tampil['nip']; ?>">Edit</a>
+                        </td>
+
+                        <td class="aksi">
+                            <a href="pegawaihapus.php?nip=<?php echo $tampil['nip']; ?>">Hapus</a>
+                        </td>
                     </tr>
 
                     <?php
@@ -73,18 +77,16 @@
                     ?>
 
                 </table>
-
             </td>
         </tr>
 
-        <!-- FOOTER -->
         <tr>
-            <td colspan="2" align="center" class="footer">
+            <td colspan="2" class="footer">
                 &copy; Asa
             </td>
         </tr>
 
     </table>
-
 </body>
+
 </html>
