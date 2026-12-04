@@ -10,7 +10,7 @@
 
 <body>
 
-    <main class="form-card">
+    <main class="form-card"> //ini buat card form
         <h1>Tambah Barang</h1>
         <p>Isi data barang pada form berikut.</p>
 

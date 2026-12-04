@@ -1,8 +1,8 @@
-<?php
+<?php 
 include 'koneksi.php';
 
-$data_barang = mysqli_query($koneksi, "SELECT * FROM barang");
-$data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai");
+$data_barang = mysqli_query($koneksi, "SELECT * FROM barang"); //ini buat nampilin data barang di select option
+$data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm tapi nampilin data pegawai di select option
 ?>
 
 <!DOCTYPE html>
@@ -28,7 +28,7 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai");
                 <button class="sidebar-toggle"
                     onclick="document.body.classList.toggle('sidebar-collapsed')">
                     ☰
-                </button>
+                </button> //ini button buat toggle sidebar
 
                 <h2>Dashboard</h2>
             </div>
@@ -55,9 +55,9 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai");
 
             <form action="transaksiinputaksi.php"
                   method="post"
-                  class="transaksi-form">
+                  class="transaksi-form"> //form buat input data transaksi
 
-                <div class="form-row">
+                <div class="form-row"> //ini buat row form biar sejajar ke samping
                     <label for="id_barang">Barang</label>
 
                     <select name="id_barang" id="id_barang" required>
@@ -69,9 +69,9 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai");
                                 data-harga="<?= $barang['harga']; ?>"
                                 data-stok="<?= $barang['stok']; ?>">
 
-                                <?= htmlspecialchars($barang['nama_barang']); ?>
+                                <?= htmlspecialchars($barang['nama_barang']); ?> 
                                 - Rp <?= number_format($barang['harga'], 0, ',', '.'); ?>
-                                (Stok <?= $barang['stok']; ?>)
+                                (Stok <?= $barang['stok']; ?>) 
 
                             </option>
                         <?php } ?>

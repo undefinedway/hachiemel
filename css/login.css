@@ -1,4 +1,3 @@
-/* 1. RESET & GLOBAL */
 * {
     margin: 0;
     padding: 0;
@@ -15,7 +14,7 @@ body {
     background: #f2f2f2;
 }
 
-/* 2. LOGIN FORM */
+/* login form */
 form {
     width: 100%;
     max-width: 390px;
@@ -25,7 +24,7 @@ form {
     box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
 }
 
-/* 3. FORM TITLE */
+/* form title */
 form h2 {
     margin-bottom: 30px;
     color: #171717;
@@ -34,7 +33,7 @@ form h2 {
     text-align: center;
 }
 
-/* 4. FORM LABELS */
+/* enih form buat label*/
 form label {
     display: block;
     margin-bottom: 7px;
@@ -43,7 +42,7 @@ form label {
     font-weight: 600;
 }
 
-/* 5. INPUT FIELDS */
+/* input fields */
 form input[type="text"],
 form input[type="password"] {
     width: 100%;
@@ -59,7 +58,7 @@ form input:focus {
     border-color: #171717;
 }
 
-/* 6. SUBMIT BUTTON */
+/* buat submit button */
 form input[type="submit"] {
     width: 100%;
     margin-top: 10px;
