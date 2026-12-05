@@ -14,7 +14,7 @@
         <tr>
             <td colspan="2" class="header">
                 <div class="header-content">
-                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button> //ini buat tombol toggle sidebar
+                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button> <!-- ini buat tombol toggle sidebar -->
                     <h2>Dashboard</h2>
                 </div>
             </td>
@@ -58,7 +58,7 @@
                     <tr>
                         <td><?php echo $tampil['id_barang']; ?></td>
                         <td><?php echo $tampil['nama_barang']; ?></td>
-                        <td>Rp <?php echo number_format($tampil['harga'], 0, ',', '.'); ?></td> //ini buat format harga biar ada titiknya
+                        <td>Rp <?php echo number_format($tampil['harga'], 0, ',', '.'); ?></td> <!-- ini buat format harga biar ada titiknya -->
                         <td><?php echo $tampil['stok']; ?></td>
                         <td class="aksi">
                             <a href="barangedit.php?id=<?php echo $tampil['id_barang']; ?>">Edit</a>

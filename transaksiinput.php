@@ -28,7 +28,7 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
                 <button class="sidebar-toggle"
                     onclick="document.body.classList.toggle('sidebar-collapsed')">
                     ☰
-                </button> //ini button buat toggle sidebar
+                </button> <!--ini button buat toggle sidebar-->
 
                 <h2>Dashboard</h2>
             </div>
@@ -55,9 +55,9 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
 
             <form action="transaksiinputaksi.php"
                   method="post"
-                  class="transaksi-form"> //form buat input data transaksi
+                  class="transaksi-form"> <!--form buat input data transaksi-->
 
-                <div class="form-row"> //ini buat row form biar sejajar ke samping
+                <div class="form-row"> <!--ini buat row form biar sejajar ke samping-->
                     <label for="id_barang">Barang</label>
 
                     <select name="id_barang" id="id_barang" required>
