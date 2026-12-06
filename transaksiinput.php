@@ -140,10 +140,10 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
 </table>
 
 <script>
-    const barang = document.getElementById('id_barang');
-    const harga = document.getElementById('harga');
-    const qty = document.getElementById('qty');
-    const total = document.getElementById('harga_total');
+    const barang = document.getElementById('id_barang'); // ni buat select option barang
+    const harga = document.getElementById('harga'); // ini buat input harga satuan
+    const qty = document.getElementById('qty'); // ini buat input quantity
+    const total = document.getElementById('harga_total'); // ini buat input harga total
 
     function hitungTotal() {
         const pilihan = barang.options[barang.selectedIndex];
