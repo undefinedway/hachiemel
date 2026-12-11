@@ -1,3 +1,4 @@
+/* ini buat ngereset jaraknya gak berantakan */
 * {
     margin: 0;
     padding: 0;
@@ -5,75 +6,177 @@
 }
 
 body {
-    display: flex;
-    align-items: center;
-    justify-content: center;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+    line-height: 1.6;
+}
+
+body > table {
+    width: 100%;
     min-height: 100vh;
-    padding: 20px;
-    font-family: "Segoe UI", Arial, sans-serif;
-    background: #f2f2f2;
+    border-collapse: collapse;
+    table-layout: auto;
 }
 
-/* login form */
-form {
-    width: 100%;
-    max-width: 390px;
-    padding: 40px;
-    border-radius: 12px;
-    background: #fff;
-    box-shadow: 0 8px 35px rgba(0, 0, 0, 0.07);
-}
-
-/* form title */
-form h2 {
-    margin-bottom: 30px;
-    color: #171717;
-    font-size: 25px;
-    letter-spacing: 1px;
-    text-align: center;
-}
-
-/* enih form buat label*/
-form label {
-    display: block;
-    margin-bottom: 7px;
-    color: #444;
-    font-size: 13px;
-    font-weight: 600;
-}
-
-/* input fields */
-form input[type="text"],
-form input[type="password"] {
-    width: 100%;
-    padding: 13px;
-    border: 1px solid #ddd;
-    border-radius: 6px;
-    outline: none;
-    font-size: 14px;
-    transition: border-color 0.2s;
-}
-
-form input:focus {
-    border-color: #171717;
-}
-
-/* buat submit button */
-form input[type="submit"] {
-    width: 100%;
-    margin-top: 10px;
-    padding: 13px;
-    border: none;
-    border-radius: 6px;
+.header {
+    height: 90px;
+    padding: 20px 35px;
+    background: #111;
     color: #fff;
-    background: #171717;
-    font-size: 14px;
-    font-weight: 600;
-    cursor: pointer;
-    transition: background 0.2s;
+    text-align: left;
 }
 
-form input[type="submit"]:hover {
+.header h2 {
+    font-size: 23px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.sidebar {
+    width: 220px !important;
+    min-width: 220px;
+    max-width: 220px;
+    height: 100%;
+    padding: 30px 18px;
+    background: #171717;
+    color: #fff;
+    vertical-align: top;
+}
+
+.sidebar h3 {
+    margin-bottom: 25px;
+    color: #888;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+.sidebar ul {
+    width: 100%;
+    list-style: none;
+}
+
+.sidebar li {
+    width: 100%;
+    margin-bottom: 10px;
+}
+
+.sidebar a {
+    display: block;
+    width: 100%;
+    min-height: 44px;
+    padding: 11px 13px;
+    border-radius: 6px;
+    color: #ccc;
+    font-size: 14px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.sidebar a:hover {
+    background: #333;
+    color: #fff;
+}
+
+.content {
+    width: auto;
+    min-width: 0;
+    min-height: 670px;
+    padding: 35px 40px;
+    background: #f5f5f5;
+    vertical-align: top;
+    overflow-x: auto;
+}
+
+.content h3 {
+    margin: 20px 0;
+    color: #171717;
+    font-size: 23px;
+    font-weight: 600;
+}
+
+.content p {
+    margin-bottom: 12px;
+    color: #777;
+    font-size: 14px;
+}
+
+.content > a {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 11px 20px;
+    border-radius: 6px;
+    background: #171717;
+    color: #fff;
+    font-size: 13px;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.content > a:hover {
     background: #444;
 }
 
+.content table {
+    width: 100%;
+    max-width: 1100px;
+    border-collapse: collapse;
+    background: #fff;
+    border: none;
+    box-shadow: 0 3px 15px rgba(0, 0, 0, 0.04);
+}
+
+.content table th {
+    padding: 14px;
+    background: #171717;
+    color: #fff;
+    border: none;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.content table td {
+    padding: 13px 14px;
+    border: none;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+    text-align: left;
+}
+
+.content table tr:hover {
+    background: #f8f8f8;
+}
+
+.content table th.aksi-header {
+    text-align: center;
+}
+
+.content table td.aksi {
+    text-align: center;
+    white-space: nowrap;
+}
+
+.content table td.aksi a {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 4px;
+    color: #222;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.2s ease;
+}
+
+.content table td.aksi a:hover {
+    background: #eee;
+}
+
+.footer {
+    padding: 17px;
+    background: #171717;
+    color: #aaa;
+    font-size: 12px;
+    text-align: center;
+}
