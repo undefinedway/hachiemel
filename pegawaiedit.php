@@ -9,6 +9,10 @@
 </head>
 <body class="halaman-transaksi">
 <table>
+    <colgroup>
+        <col style="width: 240px;">
+        <col style="width: auto;">
+    </colgroup>
     <tr>
         <td colspan="2" class="header">
             <div class="header-content">
