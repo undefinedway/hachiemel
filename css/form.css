@@ -177,6 +177,7 @@ body.halaman-transaksi {
     font-weight: 600;
 }
 
+
 .transaksi-form {
     width: 100%;
     max-width: 800px;
@@ -184,51 +185,117 @@ body.halaman-transaksi {
 
 .transaksi-form .form-row {
     display: grid;
-    grid-template-columns: 300px 460px;
+    grid-template-columns: 180px minmax(0, 460px);
     align-items: center;
     gap: 15px;
-    margin-bottom: 20px;
+    margin-bottom: 22px;
 }
 
 .transaksi-form label {
     margin: 0;
     color: #444;
-    font-size: 17px;
-    font-weight: 400;
+    font-size: 15px;
+    font-weight: 600;
 }
 
 .transaksi-form input,
 .transaksi-form select {
     width: 100%;
     max-width: 460px;
-    height: 34px;
-    padding: 5px 8px;
-    border: 1px solid #aaa;
-    border-radius: 3px;
+    height: 42px;
+    padding: 9px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 7px;
     background: #fff;
     color: #333;
     font-family: inherit;
     font-size: 14px;
     outline: none;
-}
-
-.transaksi-form input[readonly] {
-    background: #f5f5f5;
+    transition: border-color 0.2s, box-shadow 0.2s;
 }
 
 .transaksi-form input:focus,
 .transaksi-form select:focus {
-    border-color: #777;
-    box-shadow: none;
+    border-color: #302c8c;
+    box-shadow: 0 0 0 3px rgba(48, 44, 140, 0.12);
+}
+
+.transaksi-form input[readonly] {
+    background: #f1f2f6;
+    color: #555;
+    cursor: not-allowed;
 }
 
 .transaksi-form button {
     width: 140px;
-    padding: 11px;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 7px;
+    background: #302c8c;
+    color: #fff;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.2s;
+}
+
+.transaksi-form button:hover {
+    background: #211d6b;
+    transform: translateY(-1px);
+}
+
+
+/* FORM EDIT PEGAWAI */
+
+.edit-form {
+    width: 100%;
+}
+
+.edit-form table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.edit-form table td {
+    padding: 9px 5px;
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.edit-form table td:first-child {
+    width: 130px;
+    color: #444;
+    font-weight: 600;
+}
+
+.edit-form input[type="text"],
+.edit-form input[type="password"] {
+    width: 100%;
+    height: 40px;
+    padding: 9px 12px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fff;
+    color: #222;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s ease;
+}
+
+.edit-form input:focus {
+    border-color: #302c8c;
+    box-shadow: 0 0 0 3px rgba(48, 44, 140, 0.12);
+}
+
+.edit-form input[type="submit"] {
+    min-width: 120px;
+    padding: 12px 20px;
     border: none;
     border-radius: 6px;
     background: #302c8c;
-    color: #fff;
+    color: white;
     font-family: inherit;
     font-size: 14px;
     font-weight: 600;
@@ -236,7 +303,8 @@ body.halaman-transaksi {
     transition: 0.2s ease;
 }
 
-.transaksi-form button:hover {
+.edit-form input[type="submit"]:hover {
     background: #211d6b;
 }
+
 
