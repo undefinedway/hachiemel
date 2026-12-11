@@ -15,7 +15,7 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
     <title>Input Data Transaksi</title>
 
     <link rel="stylesheet" href="css/dashboard.css">
-    <link rel="stylesheet" href="css/form.css?v=10">
+    <link rel="stylesheet" href="css/form.css">
 </head>
 
 <body class="halaman-transaksi">
@@ -25,11 +25,6 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
     <tr>
         <td colspan="2" class="header">
             <div class="header-content">
-                <button class="sidebar-toggle"
-                    onclick="document.body.classList.toggle('sidebar-collapsed')">
-                    ☰
-                </button> <!--ini button buat toggle sidebar-->
-
                 <h2>Dashboard</h2>
             </div>
         </td>
