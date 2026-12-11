@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
@@ -13,10 +14,7 @@
 
         <tr>
             <td colspan="2" class="header">
-                <div class="header-content">
-                    <button type="button" class="sidebar-toggle" onclick="document.body.classList.toggle('sidebar-collapsed')">☰</button>
-                    <h2>Dashboard</h2>
-                </div>
+                <h2>Dashboard</h2>
             </td>
         </tr>
 
