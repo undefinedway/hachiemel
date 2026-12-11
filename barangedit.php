@@ -63,7 +63,9 @@
         </td>
     </tr>
     <tr>
-        <td colspan="2" class="footer">Sistem Informasi Toko</td>
+        <td colspan="2" class="footer">
+            &copy; Asa
+        </td>
     </tr>
 </table>
 </body>

@@ -7,7 +7,7 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
     $qty = (int) $_POST['qty'];
     $nip = $_POST['nip'];
 
-    // Ambil data barang
+    //buat ngeambil data barangnya 
     $stmt = mysqli_prepare($koneksi,
         "SELECT harga, stok FROM barang WHERE id_barang = ?"
     );
@@ -22,12 +22,12 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
         die("Barang tidak ditemukan.");
     }
 
-    // Cek stok
+    //buat ngecek stoknya
     if ($qty < 1 || $qty > $barang['stok']) {
         die("Quantity tidak valid atau stok tidak mencukupi.");
     }
 
-    // Ambil data pegawai
+    //ini buat ngecek pegawai deh
     $stmt = mysqli_prepare($koneksi,
         "SELECT nama FROM pegawai WHERE nip = ?"
     );
@@ -40,14 +40,14 @@ if ($_SERVER['REQUEST_METHOD'] == 'POST') {
 
     if (!$pegawai) {
         die("Pegawai tidak ditemukan.");
-    }
+    } //ini kalau pegawainya gaada bakal muncul ini
 
-    // Hitung harga
+    // ini buat ngehitung total
     $harga = (int) $barang['harga'];
     $harga_total = $harga * $qty;
     $nama = $pegawai['nama'];
 
-    // Simpan transaksi
+    // nyimpen data transakasinya
     $stmt = mysqli_prepare($koneksi,
         "INSERT INTO transaksi
         (id_barang, harga, qty, harga_total, nip, nama)

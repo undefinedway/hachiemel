@@ -129,10 +129,9 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
         </td>
     </tr>
 
-    <!-- FOOTER -->
     <tr>
         <td colspan="2" class="footer">
-            Sistem Informasi Toko
+            &copy; Asa
         </td>
     </tr>
 

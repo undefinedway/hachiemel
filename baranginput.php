@@ -70,7 +70,7 @@
 
     <tr>
         <td colspan="2" class="footer">
-            Sistem Informasi Toko
+            &copy; Asa
         </td>
     </tr>
 </table>
