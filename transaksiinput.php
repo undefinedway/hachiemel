@@ -21,6 +21,10 @@ $data_pegawai = mysqli_query($koneksi, "SELECT * FROM pegawai"); //ini juga sm t
 <body class="halaman-transaksi">
 
 <table>
+    <colgroup>
+        <col style="width: 240px;">
+        <col style="width: auto;">
+    </colgroup>
     <!-- HEADER -->
     <tr>
         <td colspan="2" class="header">
